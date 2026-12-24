@@ -1,8 +1,7 @@
 ## me:
 - i use linux (arch btw)
-- i break and fix my own setup
-- indie game dev (its a side quest, nothing much)
-- busy for now
+- indie game dev (nothing much)
+- busy for now (until summer)
 
 ## socials:
 - discord: `@vague_syntax`
